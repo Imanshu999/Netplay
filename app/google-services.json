@@ -1,0 +1,19 @@
+{
+  "project_info": {
+    "project_number": "589808352870",
+    "project_id": "netplay-pro",
+    "storage_bucket": "netplay-pro.firebasestorage.app"
+  },
+  "client": [{
+    "client_info": {
+      "mobilesdk_app_id": "1:589808352870:android:af27990dbe327d519177a7",
+      "android_client_info": { "package_name": "com.takano3d.netplay" }
+    },
+    "oauth_client": [],
+    "api_key": [{ "current_key": "AIzaSyCoi775vyh34Ze3tZfqRRvMR9oqxE67UUs" }],
+    "services": {
+      "appinvite_service": { "other_platform_oauth_client": [] }
+    }
+  }],
+  "configuration_version": "1"
+}
